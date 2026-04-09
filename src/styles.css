@@ -1,0 +1,88 @@
+/* ================================================================
+   styles.css — Full-screen map + floating debug panel
+   ================================================================ */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: #0a0a0f;
+}
+
+/* ── Map ──────────────────────────────────────────────────────── */
+
+#map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Debug panel ─────────────────────────────────────────────── */
+
+#debug-panel {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1000;
+  min-width: 260px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: rgba(10, 10, 20, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #d4d4e0;
+  font-size: 12px;
+  line-height: 1.55;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+#debug-panel h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #a3e635;
+  letter-spacing: 0.4px;
+}
+
+#debug-panel h4 {
+  margin: 10px 0 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #60a5fa;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+#debug-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#debug-panel td {
+  padding: 2px 0;
+}
+
+#debug-panel td:first-child {
+  color: #9ca3af;
+  padding-right: 12px;
+  white-space: nowrap;
+}
+
+#debug-panel td:last-child {
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  color: #e2e8f0;
+  text-align: right;
+}
